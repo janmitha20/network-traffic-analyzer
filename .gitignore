@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+reports/*.png
+reports/*.txt
+samples/*.pcap
+samples/*.pcapng
+.DS_Store
